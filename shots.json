@@ -1,0 +1,6 @@
+[
+  { "name": "1-cast.jpg", "query": "?shot=cast&seed=baitchain-7" },
+  { "name": "2-fight.jpg", "query": "?shot=fight&seed=baitchain-7" },
+  { "name": "3-catch.jpg", "query": "?shot=catch&seed=baitchain-7" },
+  { "name": "4-shop.jpg", "query": "?shot=shop&seed=baitchain-7" }
+]
